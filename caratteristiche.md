@@ -10,4 +10,5 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
+* supporto multilingua
 
