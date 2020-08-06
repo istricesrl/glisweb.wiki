@@ -7,8 +7,20 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * sistema di log robusto e versatile
   * log su filesystem
   * log su Google Compute Engine
+* sistema di controllo delle performance
+  * sistema di cronometri per l'auto valutazione
+* controllo automatico degli aggiornamenti
+* documentazione tecnica autogenerata dai commenti in formato HTML e PDF
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
 * supporto multilingua
 
+## funzionalità
+* capacità di effettuare chiamate a API REST
+
+## librerie
+* libreria per la gestione degli array
+* libreria per la gestione dell'I/O su disco
+* libreria per la gestione dell'output
+* libreria per la gestione delle stringhe
