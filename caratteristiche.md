@@ -16,6 +16,7 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 ## caratteristiche web
 * supporto per multisiti e multidomini
 * supporto multilingua
+  * localizzazione semiautomatica dei microcontenuti
 
 ## funzionalità
 * capacità di effettuare chiamate a API REST
