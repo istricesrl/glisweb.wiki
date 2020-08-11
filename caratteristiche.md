@@ -11,6 +11,7 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
   * sistema di cronometri per l'auto valutazione
 * controllo automatico degli aggiornamenti
 * documentazione tecnica autogenerata dai commenti in formato HTML e PDF
+* supporto per Memcache e Redis
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
@@ -24,3 +25,4 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione dell'I/O su disco
 * libreria per la gestione dell'output
 * libreria per la gestione delle stringhe
+* libreria per la gestione delle chiamate a REST API
