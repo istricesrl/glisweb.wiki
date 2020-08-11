@@ -26,3 +26,4 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione dell'output
 * libreria per la gestione delle stringhe
 * libreria per la gestione delle chiamate a REST API
+* libreria per la gestione di Memcache
