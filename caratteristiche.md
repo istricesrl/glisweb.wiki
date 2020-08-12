@@ -12,6 +12,7 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * controllo automatico degli aggiornamenti
 * documentazione tecnica autogenerata dai commenti in formato HTML e PDF
 * supporto per Memcache e Redis
+* supporto per MySQL/MariaDb
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
@@ -28,3 +29,4 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione delle stringhe
 * libreria per la gestione delle chiamate a REST API
 * libreria per la gestione di Memcache
+* libreria per la gestione di MySQL
