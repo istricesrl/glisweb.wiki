@@ -18,6 +18,8 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * supporto per multisiti e multidomini
 * supporto multilingua
   * localizzazione semiautomatica dei microcontenuti
+* supporto per i redirect HTTP
+* supporto per l'URL rewrite
 
 ## funzionalità
 * capacità di effettuare chiamate a API REST
@@ -30,3 +32,5 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione delle chiamate a REST API
 * libreria per la gestione di Memcache
 * libreria per la gestione di MySQL
+* libreria per la gestione dei file CSV
+
