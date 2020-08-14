@@ -17,6 +17,10 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
   * coda delle mail completamente gestibile
   * sistema di templating per le mail integrato
 * supporto per la creazione e l'utilizzo di API REST
+* potente e sicuro sistema di autenticazione e autorizzazione
+  * supporto per ACL su tabelle e righe
+  * autorizzazioni per utente e per gruppo
+  * autorizzazioni gerarchiche
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
@@ -25,6 +29,9 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * supporto per i redirect HTTP
 * supporto per l'URL rewrite
 * sistema di templating flessibile e potente
+* sistema di login e autenticazione
+  * possibilità di creazione di pagine private
+  * possibilità di creazione di contenuti ad hoc per utente e gruppo
 
 ## librerie
 * libreria per la gestione degli array
