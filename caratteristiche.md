@@ -13,6 +13,10 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * documentazione tecnica autogenerata dai commenti in formato HTML e PDF
 * supporto per Memcache e Redis
 * supporto per MySQL/MariaDb
+* supporto per invio mail tramite SMTP
+  * coda delle mail completamente gestibile
+  * sistema di templating per le mail integrato
+* supporto per la creazione e l'utilizzo di API REST
 
 ## caratteristiche web
 * supporto per multisiti e multidomini
@@ -20,9 +24,7 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
   * localizzazione semiautomatica dei microcontenuti
 * supporto per i redirect HTTP
 * supporto per l'URL rewrite
-
-## funzionalità
-* capacità di effettuare chiamate a API REST
+* sistema di templating flessibile e potente
 
 ## librerie
 * libreria per la gestione degli array
@@ -33,4 +35,4 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione di Memcache
 * libreria per la gestione di MySQL
 * libreria per la gestione dei file CSV
-
+* libreria per la gestione dell'invio di posta tramite SMTP
