@@ -21,8 +21,16 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
   * supporto per ACL su tabelle e righe
   * autorizzazioni per utente e per gruppo
   * autorizzazioni gerarchiche
+* gestione automatica dei cookie autorizzati e bloccati
+  * piena compatibilità con la normativa vigente
 
 ## caratteristiche web
+* supporto delle tecnologie web più recenti
+  * HTML5
+  * CSS3
+  * Javascript e Ajax
+  * JQuery
+  * Bootstrap 4
 * supporto per multisiti e multidomini
 * supporto multilingua
   * localizzazione semiautomatica dei microcontenuti
@@ -32,6 +40,14 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * sistema di login e autenticazione
   * possibilità di creazione di pagine private
   * possibilità di creazione di contenuti ad hoc per utente e gruppo
+* privacy policy semiautomatica
+  * policy costantemente aggiornata rispetto ai cambiamenti normativi
+  * registrazione dei consensi ai trattamenti
+  * registrazione dei consensi ai cookie
+* sistema di templating potente e semplice da utilizzare
+  * libreria di template già pronti da personalizzare e utilizzare
+  * librerie di funzioni per la creazione veloce di contenuti complessi
+* completa responsività grazie all'uso di Bootstrap 4
 
 ## librerie
 * libreria per la gestione degli array
