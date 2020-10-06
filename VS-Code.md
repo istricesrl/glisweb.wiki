@@ -18,15 +18,17 @@ Se voglio cambiare il branch su cui lavorare basterà premere il nome del branch
 il nuovo branch su cui lavorare.
 Noterete che il nome del branch sulla barra azzurra sarà cambiato, se così non fosse allora ripetere l'operazione.
 
-## Effettuare un Commit
+## Effettuare Commit
 Vado nella sezione Source Control,noterete che ci sarà un numero di notifica in base a quante modifiche si stanno effettuando. Porre attenzione di essere nel branch desiderato.
 Sotto "Changes" troverò i file a cui ho apportato le modifiche salvate. Sopra questa lista troverò una barra
 dove andrò a scrivere il commit. Per inviarlo premo sulla spunta soprastante la barra o premo Ctrl+ Enter.
 
-## Effettuare un Push e Pull
+## Effettuare Push e Pull
 Le operazioni di Push/Pull possono essere eseguite nel seguente modo:
 * clicco Ctrl, Shift e P
 * scrivo nella barra di ricerca " git push" oppure "git pull"
+
+
 
 
 
