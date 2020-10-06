@@ -2,6 +2,8 @@
 In questa pagina vengono illustrate le principali caratteristiche del framework GlisWeb
 
 ## caratteristiche tecniche
+* architettura modulare e flessibile
+  * supporto per la customizzazione del codice a tutti i livelli
 * configurazione tramite PHP, Json o Yaml
   * configurazione Json e Yaml compatibile con ambienti containerizzati
 * sistema di log robusto e versatile
