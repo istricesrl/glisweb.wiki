@@ -14,7 +14,7 @@ Per creare un nuovo branch bisogna:
 * selezionare il percorso su cui si vuole creare in nuovo branch;
 
 ## Spostarsi tra i Branch
-Se voglio cambiare il branch su cui lavorare basterà premere sempre sulla barra azzurra il nome del branch e selezionare nella lista che vi si aprirà
+Se voglio cambiare il branch su cui lavorare basterà premere il nome del branch sulla barra azzurra il e selezionare nella lista che vi si aprirà
 il nuovo branch su cui lavorare.
 Noterete che il nome del branch sulla barra azzurra sarà cambiato, se così non fosse allora ripetere l'operazione.
 
