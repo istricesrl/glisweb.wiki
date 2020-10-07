@@ -1,5 +1,7 @@
 # Come clonare un progetto con Git su VS Code
 
+Se non avete ancora installato VisualStudio Code potete scaricarlo qui: https://code.visualstudio.com/download
+
 Aprire VS Code e installare l'estesione "GitHub Pull Requests and Issues".
 
 
