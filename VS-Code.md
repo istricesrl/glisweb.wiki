@@ -35,17 +35,26 @@ Per creare un nuovo branch bisogna:
 ## Spostarsi tra i Branch
 Se voglio cambiare il branch su cui lavorare basterà premere il nome del branch sulla barra azzurra il e selezionare nella lista che vi si aprirà
 il nuovo branch su cui lavorare.
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioGit-GitSwitchBranch.png)
+
 Noterete che il nome del branch sulla barra azzurra sarà cambiato, se così non fosse allora ripetere l'operazione.
+
 
 ## Effettuare Commit
 Vado nella sezione Source Control,noterete che ci sarà un numero di notifica in base a quante modifiche si stanno effettuando. Porre attenzione di essere nel branch desiderato.
 Sotto "Changes" troverò i file a cui ho apportato le modifiche salvate. Sopra questa lista troverò una barra
 dove andrò a scrivere il commit. Per inviarlo premo sulla spunta soprastante la barra o premo Ctrl + Enter.
 
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitCommit.png)
+
+
 ## Effettuare Push e Pull
 Le operazioni di Push/Pull possono essere eseguite nel seguente modo:
 * clicco Ctrl + Shift + P
 * scrivo nella barra di ricerca " git push" oppure "git pull"
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPushPull.png)
 
 
 
