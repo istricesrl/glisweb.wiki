@@ -1,7 +1,10 @@
 # Come clonare un progetto con Git su VS Code
 
 Aprire VS Code e installare l'estesione "GitHub Pull Requests and Issues".
+
+
 Premendo i tasti Ctrl + Shift + P apparirà una barra di ricerca. Cercare "git clone", inserire l'URL della repository.
+
 Vi si chiederà di selezionare una cartella, in questa verrà clonato il progetto. 
 A questo punto dovreste vedere sull'Explorer di VS Code la cartella appena creata con i file del progetto.
 
