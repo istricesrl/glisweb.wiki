@@ -4,8 +4,12 @@ Se non avete ancora installato VisualStudio Code potete scaricarlo qui: https://
 
 Aprire VS Code e installare l'estesione "GitHub Pull Requests and Issues".
 
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-Plugin-GitHutPullRequestAndIssue.png)
+
 
 Premendo i tasti Ctrl + Shift + P apparirà una barra di ricerca. Cercare "git clone", inserire l'URL della repository.
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitClone.png)
 
 Vi si chiederà di selezionare una cartella, in questa verrà clonato il progetto. 
 A questo punto dovreste vedere sull'Explorer di VS Code la cartella appena creata con i file del progetto.
@@ -15,10 +19,18 @@ A questo punto dovreste vedere sull'Explorer di VS Code la cartella appena creat
 ## Creare un nuovo Branch
 In basso troverete una barra azzurra dove verranno riportate alcune informazioni tra cui il branch su cui state lavorando.
 Per creare un nuovo branch bisogna:
-* cliccare sul nome del branch che si trova sulla barra azzurra in basso a sinistra;
-* cliccare su"create new branch"; 
-* inserire il nome del nuovo branch;
-* selezionare il percorso su cui si vuole creare in nuovo branch;
+* 1 cliccare sul nome del branch che si trova sulla barra azzurra in basso a sinistra;
+* 2 cliccare su"create new branch"; 
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitNewBanch.png)
+
+* 3 inserire il nome del nuovo branch;
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitNomeBranch.png)
+
+* 4 selezionare il percorso su cui si vuole creare in nuovo branch;
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPercorsoBranch.png)
 
 ## Spostarsi tra i Branch
 Se voglio cambiare il branch su cui lavorare basterà premere il nome del branch sulla barra azzurra il e selezionare nella lista che vi si aprirà
