@@ -54,7 +54,7 @@ Le operazioni di Push/Pull possono essere eseguite nel seguente modo:
 * clicco Ctrl + Shift + P
 * scrivo nella barra di ricerca " git push" oppure "git pull"
 
-![](https://github.com/istricesrl/gl* * isweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPushPull.png)
+![]https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPushPull.png)
 
 In alternativa, il push lo potete eseguire cliccando sulla barra azzura i numeri di notifica.
 
