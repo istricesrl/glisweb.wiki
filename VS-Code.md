@@ -60,7 +60,7 @@ In alternativa, il push lo potete eseguire cliccando sulla barra azzura i numeri
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPush.png)
 
-#Lavorare in localhost
+# Lavorare in localhost
 
 ## creare config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
