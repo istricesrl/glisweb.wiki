@@ -96,8 +96,12 @@ Il file sarà strutturato nel seguente modo:
 Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
 Eseguire il comando: composer update
 
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-EseguireComposer.png)
+
 ## creare il db
-Su localhost/myphpadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
+Su localhost/phpmyadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-ImportareFileSQL.png)
 
 # Suggerimenti 
 
