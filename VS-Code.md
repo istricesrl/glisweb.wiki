@@ -60,6 +60,44 @@ In alternativa, il push lo potete eseguire cliccando sulla barra azzura i numeri
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-OperazioniGit-GitPush.png)
 
+#Lavorare in localhost
+## creare config.json
+Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
+Il file sarà strutturato nel seguente modo:
+{
+    "auth": {
+        "accounts": {
+          "root": {
+            "password": "password"
+          }
+        }
+      },
+    "mysql": {
+        "servers": {
+        "localhost": {
+            "address": "127.0.0.1",
+            "port": "3306",
+            "username": "root",
+            "password": "",
+            "db": "glisweb"
+        }
+        },
+        "profiles": {
+        "TEST": {
+            "servers": [
+            "localhost"
+            ]
+          }
+        }
+    }
+}
+## eseguire composer
+Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
+Eseguire il comando: composer update
+
+## creare il db
+Su localhost/myphpadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
+
 # Suggerimenti 
 
 ## Plugin
