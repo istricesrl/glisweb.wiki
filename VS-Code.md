@@ -117,7 +117,7 @@ Per sfruttare al meglio VS Code vi consiglio di installare alcuni plugin come:
 
 
 
-
+[config.json](https://github.com/istricesrl/glisweb/blob/master/_usr/_config/_json/_examples/example.config.json)
 
 
 
