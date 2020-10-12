@@ -64,34 +64,7 @@ In alternativa, il push lo potete eseguire cliccando sulla barra azzura i numeri
 
 ## creare config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
-Il file sarà strutturato nel seguente modo:
-{
-    "auth": {
-        "accounts": {
-          "root": {
-            "password": "password"
-          }
-        }
-      },
-    "mysql": {
-        "servers": {
-        "localhost": {
-            "address": "127.0.0.1",
-            "port": "3306",
-            "username": "root",
-            "password": "",
-            "db": "glisweb"
-        }
-        },
-        "profiles": {
-        "TEST": {
-            "servers": [
-            "localhost"
-            ]
-          }
-        }
-    }
-}
+Il file sarà strutturato nel seguente modo: [config.json](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_config/_json/example.config.json)
 ## eseguire composer
 Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
 Eseguire il comando: composer update
@@ -113,12 +86,3 @@ Per sfruttare al meglio VS Code vi consiglio di installare alcuni plugin come:
 * Git History Diff
 * PHP Intelephese
 * Remote SH
-
-
-
-
-[config.json](https://github.com/istricesrl/glisweb/blob/master/_usr/_config/_json/_examples/example.config.json)
-
-
-
-
