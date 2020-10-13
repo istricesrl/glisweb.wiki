@@ -36,5 +36,5 @@ Il file sarà strutturato nel seguente modo: [config.json](https://github.com/is
 ### creare il db
 Su localhost/phpmyadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
 
-![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-ImportareFileSQL.png)
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareLocalhost-InstallazioneAmbiente-ImportareFileSQL.png)
 
