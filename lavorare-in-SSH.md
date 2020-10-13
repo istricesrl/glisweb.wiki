@@ -68,7 +68,7 @@ Controllo di aver scaricato l'estensione "Remote SSH" su VS Code. Dopodiché :
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareSSH-RemoreSSHVSCode.png)
 
-3. inserire root@web01.istricesrl.it;
+3. inserire root@web01.istricesrl.it
 4. selezionare Linux;
 
 Se la connessione è andata a buon fine allora vi si aprirà una nuova schermata di VS Code :
