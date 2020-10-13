@@ -53,7 +53,7 @@ Verrà visualizzata una schermata simile alla seguente (dove "username" è sosti
 
 Premi INVIO per accettare il valore predefinito oppure specificare un percorso in cui vuoi che vengano generate le chiavi.
 Ti verrà richiesto di usare una passphrase per crittografare i file di chiave privata (anche in questo caso puoi premere INVIO).
-A quato punto è stata creata una coppia di chiave pubblica/privata.
+A questo punto è stata creata una coppia di chiave pubblica/privata.
 
 ### visualizzare la chiave pubblica
 Sempre dalla PowerShell entrate nella cartella .ssh : `cd ~\.ssh\`
