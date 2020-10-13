@@ -3,11 +3,17 @@ Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisW
 
 ## lavorare con MS Windows
 
+### configuare httpd.conf
+Aprire Xampp e modificare il file httpd.conf. Questo serve nel caso in cui i permessi siano negati.
+
+
+
+
 ### eseguire composer
 Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
 Eseguire il comando: composer update
 
-![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-EseguireComposer.png)
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareLocalhost-MSWindows-EseguireComposer.png)
 
 ## lavorare con Ubuntu Linux
 
@@ -15,6 +21,8 @@ Eseguire il comando: composer update
 
 ## completare l'installazione dell'ambiente
 Le seguenti operazioni sono comuni a tutte le piattaforme e concludono l'installazione dell'ambiente.
+
+### 
 
 ### creare il file config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
