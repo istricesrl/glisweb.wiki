@@ -31,7 +31,7 @@ Controllate che la voce AllowOverride sia settata "All" e che la root sia corret
 
 ### creare il file config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
-Il file sarà strutturato nel seguente modo: [config.json](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_config/_json/example.config.json)
+Il file sarà strutturato nel seguente modo: [config.json](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_config/_json/example.full.json)
 
 ### creare il db
 Su localhost/phpmyadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
