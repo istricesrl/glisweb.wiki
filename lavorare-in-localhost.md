@@ -3,6 +3,12 @@ Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisW
 
 ## lavorare con MS Windows
 
+### eseguire composer
+Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
+Eseguire il comando: composer update
+
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-EseguireComposer.png)
+
 ## lavorare con Ubuntu Linux
 
 ## configurare GlisWeb
@@ -10,11 +16,6 @@ Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisW
 ### creare il file config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
 Il file sarà strutturato nel seguente modo: [config.json](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_config/_json/example.config.json)
-## eseguire composer
-Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
-Eseguire il comando: composer update
-
-![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/VSCode-LavoroLocalhost-EseguireComposer.png)
 
 ### creare il db
 Su localhost/phpmyadmin creo un database denominato glisweb. Importo i file : _usr/_database/mysql.schema e  _usr/_database/mysql.data (in questo ordine).
