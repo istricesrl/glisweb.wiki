@@ -11,7 +11,10 @@ Eseguire il comando: composer update
 
 ## lavorare con Ubuntu Linux
 
-## configurare GlisWeb
+## lavorare con Mac OS
+
+## completare l'installazione dell'ambiente
+Le seguenti operazioni sono comuni a tutte le piattaforme e concludono l'installazione dell'ambiente.
 
 ### creare il file config.json
 Creare dentro il progetto la cartella 'src' e creare al suo interno un file denominato 'config.json'.
