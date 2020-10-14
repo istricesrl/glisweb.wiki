@@ -1,5 +1,5 @@
 # introduzione
-Questa pagina mostra come sull'host remoto.
+Questa pagina mostra come lavorare sull'host remoto.
 
 ## OpenSSH per Windows
 
