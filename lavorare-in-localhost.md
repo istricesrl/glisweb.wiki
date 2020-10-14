@@ -1,10 +1,13 @@
 # Lavorare in localhost
 Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisWeb su localhost.
 
+# installare Xampp
+Prima di tutto, se non avete ancora installato Xampp potete scaricarlo qui: https://www.apachefriends.org/it/download.html
+
 ## lavorare con MS Windows
 
 ### eseguire composer
-Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
+Aprite il Terminal di VS Code, entrate dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
 Eseguire il comando: `composer update`
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareLocalhost-MSWindows-EseguireComposer.png)
@@ -18,7 +21,7 @@ Le seguenti operazioni sono comuni a tutte le piattaforme e concludono l'install
 
 
 ### configuare httpd.conf
-Aprire Xampp e modificare il file httpd.conf. Questo serve nel caso in cui i permessi siano negati.
+Aprite Xampp e modificate il file httpd.conf. Questo serve nel caso in cui i permessi siano negati.
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareLocalhost-InstallazioneAmbiente-XamppHttpd.png)
 
