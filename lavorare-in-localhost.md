@@ -5,7 +5,7 @@ Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisW
 
 ### eseguire composer
 Aprire il Terminal di VS Code, entrare dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
-Eseguire il comando: composer update
+Eseguire il comando: `composer update`
 
 ![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/LavorareLocalhost-MSWindows-EseguireComposer.png)
 
