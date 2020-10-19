@@ -1,29 +1,43 @@
 # introduzione
 
-Questa pagina mostra come creare una tab in una page già esistente.
+Questa pagina mostra come creare una form o una subform (tab) in una pagina già esistente.
 
-Considerate che vogliate aggiungere la tab "cliente" alla page "anagrafica".
+Supponiamo ad esempio che vogliate aggiungere la tab "cliente" alla form "anagrafica".
 
 FOTO DELLA TAB CLIENTE
 
-# step:
+# procedura
+
+## file da creare o modificare
+
 1. modificate il file page __anagrafica.it-IT.php_
 2. create il file __anagrafica.form.cliente.php_
 3. create il file _anagrafica.form.cliente.html_
 
 ## modificate il file __anagrafica.it-IT.php_
 
-Il file in questione si trova nella cartella: _src/_inc/_pages e contiene le descrizioni delle macro che vengono visualizzate in quella stessa page.
-La modifica consiste nell'aggiornare il file già esistente con il seguente schema:
-* l'ID termina per "form"
-* il nome dello schema termina per "form"
-* il nome della macro PHP termina per "form"
-* solitamente viene inclusa anche la macro "_default.form.php"
-* il nome inizia con quello dell'entità gestita
+Il file in questione si trova nella cartella: _src/_inc/_pages e contiene le descrizioni delle pagine relative all'entità anagrafica; ogni entità ha solitamente un suo file separato.
+
+La modifica consiste nell'aggiornare il file già esistente aggiungendo un blocco di codice che definisca la nuova pagina con il seguente schema:
+
+* per le pagine "form"
+  * l'ID termina per "form"
+  * il nome dello schema termina per "form"
+  * il nome della macro PHP termina per "form"
+    * solitamente viene inclusa anche la macro "_default.form.php"
+    * opzionalmente può essere inclusa una macro di default relativa all'entità
+  * il nome inizia con quello dell'entità gestita
+* per le pagine "form collegate"
+  * l'ID contiene "form" e termina con un identificativo descrittivo
+  * il nome dello schema contiene "form" e termina con l'identificativo descrittivo
+  * il nome della macro PHP contiene "form" e termina con l'identificativo descrittivo
+    * solitamente viene inclusa anche la macro "_default.form.php"
+    * opzionalmente può essere inclusa una macro di default relativa all'entità
+  * il nome inizia con quello dell'entità gestita
 
 Esempio:
-	// gestione anagrafica cliente
 
+	// gestione anagrafica cliente
 	$p['anagrafica.form.cliente'] = array(
 	    'sitemap'		=> false,
 	    'title'		=> array( $l		=> 'cliente' ),
@@ -33,7 +47,7 @@ Esempio:
 	    'macro'		=> array( '_src/_inc/_macro/_anagrafica.form.cliente.php' ),
 	    'auth'		=> array( 'groups'	=> array(	'roots', 'staff' ) ),
 	    'etc'		=> array( 'tabs'	=> $p['anagrafica.form']['etc']['tabs'] )
-);
+	);
 
 ## create il file __anagrafica.form.cliente.php_
 Create il file dentro la cartella _src/_inc/_macro. Il file deve avere la seguente struttura:
@@ -51,7 +65,8 @@ esempio:
        $cf['mysql']['connection'],
        'SELECT id, __label__ FROM settori_view                       //settori_view = nome della view di riferimento
 
-* importare le macro di default
+* importare le macro di default:
+
        //macro di default
        require DIR_SRC_INC_MACRO . '_default.php'
 
@@ -68,7 +83,7 @@ In primis il primo blocco del file viene scritto in Twig nel seguente modo:
      //esempio primo blocco
      {% import '_bin/_form.html' as frm %}
      {% import 'bin/default.html' as def %}
-     {% import 'bin/anagrafica.form.cliente.sub.html' as sub %}        //**attenzione qui** in questo caso avete una subform, altrimenti inserite 'bin/anagrafica.form.sub.html '
+     {% import 'bin/anagrafica.form.cliente.sub.html' as sub %}        
 
      {% extends "ext/main.html" %}
 
@@ -95,6 +110,8 @@ In primis il primo blocco del file viene scritto in Twig nel seguente modo:
           {% set activity = 'inserimento' %}
           {% set legend = 'inserimento nuovo oggetto' %}
      {% endif %}
+
+**attenzione qui** l'inclusione del file Twig delle sub dipende dalla pagina in cui vi trovate, quindi ad esempio per la pagina 'anagrafica.form' sarà 'bin/anagrafica.form.sub.html', per 'anagrafica.form.clienti' sarà 'bin/anagrafica.form.clienti.sub.html' eccetera; ovviamente questo è necessario solo se la pagina ha effettivamente dei subform.
 
 **esempio form di gestione**
 
