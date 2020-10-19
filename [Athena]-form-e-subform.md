@@ -4,7 +4,7 @@ Questa pagina mostra come creare una form o una subform (tab) in una pagina già
 
 Supponiamo ad esempio che vogliate aggiungere la tab "cliente" alla form "anagrafica".
 
-FOTO DELLA TAB CLIENTE
+![](https://github.com/istricesrl/glisweb/blob/feature/documentazine-sophie/_usr/_docs/_img/AthenaFormSubform-Introduzione-EsempioTabCliente.png)
 
 # procedura
 
