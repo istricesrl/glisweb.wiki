@@ -11,7 +11,7 @@ FOTO DELLA TAB CLIENTE
 2. create il file __anagrafica.form.cliente.php_
 3. create il file _anagrafica.form.cliente.html_
 
-## 1. modificate il file __anagrafica.it-IT.php_
+## modificate il file __anagrafica.it-IT.php_
 
 Il file in questione si trova nella cartella: _src/_inc/_pages e contiene le descrizioni delle macro che vengono visualizzate in quella stessa page.
 La modifica consiste nell'aggiornare il file già esistente con il seguente schema:
@@ -35,7 +35,7 @@ Esempio:
 	    'etc'		=> array( 'tabs'	=> $p['anagrafica.form']['etc']['tabs'] )
 );
 
-## 2. create il file __anagrafica.form.cliente.php_
+## create il file __anagrafica.form.cliente.php_
 Create il file dentro la cartella _src/_inc/_macro. Il file deve avere la seguente struttura:
 * dichiarate la tabella gestita
 esempio:
@@ -50,5 +50,119 @@ esempio:
        $cf['memcache']['connection'],
        $cf['mysql']['connection'],
        'SELECT id, __label__ FROM settori_view                       //settori_view = nome della view di riferimento
+
+* importare le macro di default
+       //macro di default
+       require DIR_SRC_INC_MACRO . '_default.php'
+
+**IMPORTANTE** in questo caso specifico la tab cliente la possono vedere solo i clienti e non altre categorie(esempio gli agenti non possono vederla).
+Dunque: oltre alla macro di default importate anche la macro per l'entità anagrafica(_anagrafica.form.default.php), creata sempre nella cartella _macro con (in questo caso) il vincolo che se l'account è cliente allora può vedere la tab, altrimenti no.
+Questa dovrete importarla in tutti i file di riferimento alle tab, in modo tale che ogni volta che cambiate pagina tiene conto del vincolo.
+
+## create il file _anagrafica.form.cliente.html_
+Questo file dovete crearlo nella cartella _src/_templates/_athena.
+In primis il primo blocco del file viene scritto in Twig nel seguente modo:
+
+**esempio primo blocco**
+
+     //esempio primo blocco
+     {% import '_bin/_form.html' as frm %}
+     {% import 'bin/default.html' as def %}
+     {% import 'bin/anagrafica.form.cliente.sub.html' as sub %}        //**attenzione qui** in questo caso avete una subform, altrimenti inserite 'bin/anagrafica.form.sub.html '
+
+     {% extends "ext/main.html" %}
+
+     {% block main %}
+
+     {# DEFINIZIONI #}
+     {% set table = form.table %}
+     {% set ietf = localization.language.ietf %}
+
+     {# ACCOUNT #}
+     {% if session.account.id %}
+          {% set account = session.account.id %}
+     {% else %}
+          {% set account = '__null__' %}
+     {% endif %}
+
+     {# TIPO DI METODO E ATTIVITA' SVOLTA #}
+     {% if request[ table ].id %}
+          {% set method = 'update' %}
+          {% set activity = 'aggiornamento' %}
+          {% set legend = 'aggiornato ' ~ request[ table ][ 'timestamp_aggiornamento' ]|date('Y/m/d H:i:s') %}
+     {% else %}
+          {% set method = 'post' %}
+          {% set activity = 'inserimento' %}
+          {% set legend = 'inserimento nuovo oggetto' %}
+     {% endif %}
+
+**esempio form di gestione**
+
+     // form di getione
+     {# FORM DI GESTIONE #}
+     <section class="row">
+     <div class="col-md-12">
+          <form id="form-{{ table }}" class="warning-if-changed" action="{{ page.path[ ietf ] }}" method="post">
+
+          {# CAMPI HIDDEN DI BASE #}
+          <input type="hidden" id="id" name="{{ table }}[id]" value="{{ request[ table ].id }}">
+          <input type="hidden" id="method" name="{{ table }}[__method__]" value="{{ method }}">
+          <input type="hidden" id="reset" name="{{ table }}[__reset__]" value="">
+          <input type="hidden" id="timestamp" name="{{ table }}[timestamp_{{ activity }}]" value="{{ 'now'|date('U') }}">
+          <input type="hidden" id="account" name="{{ table }}[id_account_{{ activity }}]" value="{{ account }}">
+          {% if request.__backurl__ %}{# TODO VEDERE SE FUNZIONA ANCHE COSÌ FUORI DALL'IF #}{% endif %}
+          <input type="hidden" id="backurl" name="__backurl__" value="{{ request.__backurl__ }}">
+
+          {# MODULO PRINCIPALE #}
+          // in questo modulo inserite il contenuto della tab in html
+
+          //esempio di eventuali subform
+          {# SUBFORM SETTORI E ATTIVITA #}
+          {{ sub.settori( table, 'anagrafica_settori', 'settori e attività', site, page, pages, localization.language.ietf, etc, request, session ) }}
+
+          //esempio di eventuali bottoni e comandi
+          {# BOTTONI E COMANDI DEL MODULO #}
+          <fieldset class="form-controls">
+          {{ def.controls( page, pages, ietf, session, table, request ) }}
+          </fieldset>
+
+### create le eventuali subform
+Questi file dovete crearli nella cartella  _src/_templates/_athena/_bin e denominarlo come il file html a cui fa riferimento ma con l'aggiunta di '.sub'. Esempio _anagrafica.form.cliente.sub.html_.
+
+    //esempio subform
+    {% macro settori( table, subtable, legend, site, page, pages, lang, etc, request, session ) %}
+    {% import '_bin/_form.html' as frm %}
+    {% set counter = 0 %}
+    <fieldset id="{{ subtable }}">
+        {{ frm.subformLegend( subtable, legend ) }}
+        {% if request[ table ][ subtable ]|length %}{% set t = request[ table ][ subtable ]|length - 1 %}
+        {% else %}{% set t = 0 %}{% endif %}
+        {% for i in 0..t %}
+        {% set r = request[ table ][ subtable ][ i ] %}
+        {% if session.account.id %}{% set account = session.account.id %}{% else %}{% set account = '__null__' %}{% endif %}
+        {% if request[ table ][ subtable ][ i ].id %}{% set action = 'aggiornamento' %}
+        {% else %}{% set action = 'inserimento' %}{% endif %}
+        {% set timestamp = 'now'|date('U') %}
+        <div id="{{ subtable }}_{{ i }}">
+            {{ frm.input( table, subtable, i, 'id', '', '', request, '', 'hidden' ) }}
+            {{ frm.input( table, subtable, i, 'id_anagrafica', '', '', '', '__parent_id__', 'hidden' ) }}
+            {{ frm.input( table, subtable, i, 'id_account_' ~ action, '', '', '', account, 'hidden' ) }}
+            {{ frm.input( table, subtable, i, 'timestamp_' ~ action, '', '', '', timestamp, 'hidden' ) }}
+            <div class="form-group form-row">
+                <div class="col">
+                    {{ frm.selectBox( table, subtable, i, 'id_settore', '', etc.select.settori, request ) }}
+                </div>
+                {% if r.id %}
+                <div class="col-auto text-right remove-on-duplicate d-print-none">
+                    {{ frm.trashButton( table, subtable, page, pages, r, lang, request ) }}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+        </fieldset>
+        {% endmacro %}
+
+
 
 
