@@ -62,4 +62,6 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione dei file CSV
 * libreria per la gestione dell'invio di posta tramite SMTP
 * libreria per la gestione di file Json
+* libreria per la gestione di Google Recaptcha
+* libreria per la gestione dei cronometri
 
