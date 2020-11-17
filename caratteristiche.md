@@ -61,3 +61,5 @@ In questa pagina vengono illustrate le principali caratteristiche del framework 
 * libreria per la gestione di MySQL
 * libreria per la gestione dei file CSV
 * libreria per la gestione dell'invio di posta tramite SMTP
+* libreria per la gestione di file Json
+
