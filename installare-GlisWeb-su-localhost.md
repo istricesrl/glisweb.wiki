@@ -4,9 +4,11 @@ Questa pagina mostra come creare e configurare l'ambiente per lavorare con GlisW
 # lavorare con MS Windows
 
 ## installare Xampp
-Prima di tutto, se non avete ancora installato Xampp potete scaricarlo qui: https://www.apachefriends.org/it/download.html
+Prima di tutto, se non avete ancora installato Xampp potete scaricarlo 
 
 ## eseguire composer
+Installare il composer come illustrato [qui](https://getcomposer.org/download/): 
+
 Aprite il Terminal di VS Code, entrate dentro la cartella del progetto, esempio C:/xampp/htdocs/glisweb.
 Eseguire il comando: `composer update`
 
